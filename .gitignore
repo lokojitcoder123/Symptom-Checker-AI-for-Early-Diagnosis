@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Notebook and tool caches
+.ipynb_checkpoints/
+.streamlit/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Generated project artifacts (uncomment if artifacts should stay local)
+# data/raw/*.csv
+# data/processed/*.csv
+# models/*.joblib
+# models/*.json
+# reports/figures/*.png
