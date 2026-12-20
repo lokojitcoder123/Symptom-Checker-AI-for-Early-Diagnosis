@@ -1,0 +1,12 @@
+{
+  "selected_model": "Bernoulli Naive Bayes",
+  "test_metrics": {
+    "accuracy": 0.633177570093458,
+    "precision_macro": 0.6470110459301432,
+    "recall_macro": 0.6339549712841388,
+    "f1_macro": 0.6393788235473717
+  },
+  "feature_influence_measure": "Log-Probability Range",
+  "test_examples": 428,
+  "feature_count": 16
+}
